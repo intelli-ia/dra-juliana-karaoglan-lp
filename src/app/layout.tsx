@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   title: "Dra. Juliana Karaoglan",
   description: "Dra. Juliana Karaoglan",
   icons: {
-    icon: "/logo.svg",
-    apple: "/logo.svg",
+    icon: "/favicon.svg",
+    apple: "/favicon.svg",
   },
 };
 
