@@ -10,7 +10,8 @@ interface CTAButtonProps {
   target?: string;
   rel?: string;
   className?: string;
-  size?: "sm" | "default";
+  size?: "sm" | "default" | "lg";
+  variant?: "gold" | "outline" | "ghost";
 }
 
 export function CTAButton({
@@ -20,9 +21,10 @@ export function CTAButton({
   rel,
   className = "",
   size = "default",
+  variant = "gold",
 }: CTAButtonProps) {
   return (
-    <Button asChild variant="gold" size={size} className={className}>
+    <Button asChild variant={variant} size={size} className={className}>
       <Link href={href} target={target} rel={rel}>
         {label}
         <ArrowRight className={size === "sm" ? "h-3.5 w-3.5" : "h-4 w-4"} />

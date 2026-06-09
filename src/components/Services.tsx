@@ -1,101 +1,81 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
-import { CTAButton } from "@/components/ui/CTAButton";
-import { WA_LINK } from "@/lib/constants";
 
 const audiences = [
   {
-    number: "01",
-    title: "Profissionais da saúde e do movimento",
+    title: "Pediatria",
+    subtitle: "Acompanhamento integral",
     description:
-      "Fisioterapeutas, educadores físicos e bailarinos que querem treinar em um estúdio à altura do seu conhecimento corporal, exigindo profundidade técnica e linhagem reconhecida.",
+      "Consultas de rotina, orientação em sono, alimentação, vacinação e desenvolvimento. Um olhar completo para cada fase da infância, sempre com escuta atenta aos pais e às necessidades da criança.",
   },
   {
-    number: "02",
-    title: "Iniciantes com vontade de começar certo",
+    title: "Pneumopediatria",
+    subtitle: "Saúde respiratória",
     description:
-      "Quem quer começar no Pilates com uma base sólida, aprendendo o método original no mesmo estúdio que forma os melhores profissionais do mercado.",
-  },
-  {
-    number: "03",
-    title: "Quem convive com dores ou tensões",
-    description:
-      "Pessoas que precisam de alívio e reabilitação, contando com a nossa especialização avançada em dor para recuperar o bem-estar e a segurança nos movimentos.",
+      "Avaliação e tratamento de asma, rinite, bronquiolite, pneumonias e infecções de repetição. Mais que tratar crises, meu trabalho é prevenir complicações, controlar sintomas e devolver qualidade de vida.",
   },
 ];
 
 export default function ForWhomSection() {
   return (
-    <section id="para-quem" className="bg-white py-20 md:py-32">
+    <>
+    <section id="para-quem" className="bg-primary py-20 md:py-32">
 
-      {/* Container full-width */}
+      {/* Conteúdo principal */}
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
-        className="bg-black mx-6 md:mx-16 rounded-3xl px-8 md:px-16 py-12 md:py-16"
+        className="mx-auto px-6 md:px-10 max-w-7xl"
       >
-        <div className="flex flex-col md:flex-row items-center gap-10 md:gap-16">
-          <div className="max-w-lg">
-            <h2 className="font-sora font-bold text-2xl md:text-3xl lg:text-4xl text-white leading-tight mb-4">
-              Te acompanhamos para praticar o método de Joseph Pilates com{" "}
-              <span className="text-[#CF9D2F]">precisão e segurança.</span>
+        <div className="flex flex-col md:flex-row items-start gap-10 md:gap-20">
+          <div className="md:w-1/3 shrink-0">
+            <h2 className="font-display font-medium text-3xl md:text-4xl lg:text-5xl text-accent leading-tight">
+              A infância pede tempo, cuidado e verdade.
             </h2>
-            <p className="text-white/50 text-sm md:text-base mb-8 max-w-2xl">
-              Independente do seu nível, a Active te leva para o próximo nível no Pilates Clássico.
-            </p>
-            <CTAButton
-              href={WA_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              label="Garantir minha vaga"
-            />
           </div>
-          <div className="relative w-full md:flex-1 h-72 md:h-[420px] shrink-0 rounded-2xl overflow-hidden">
-            <Image
-              src="/IMG-20240618-WA0081.webp"
-              alt="Aula de Pilates Clássico na Active Pilates"
-              fill
-              quality={92}
-              sizes="(max-width: 768px) 100vw, 384px"
-              className="object-cover"
-            />
+          <div className="md:flex-1 space-y-5 text-secondary font-body text-base md:text-lg leading-relaxed">
+            <p>Nem toda tosse é "normal", nem toda falta de ar é "fase". Por trás de cada sintoma existe uma criança que precisa respirar bem para crescer bem — e uma família que merece clareza e tranquilidade.</p>
+            <p>Escolhi a Pneumopediatria porque a respiração é a base da vida. Quando ela está protegida, o sono melhora, a energia volta, o aprendizado flui e a casa respira alívio.</p>
+            <p>É assim que trabalho: escuta primeiro, conduta responsável depois. Sem atalhos. Sem pressa. Com ciência atualizada e linguagem acessível.</p>
+            <p>Meu compromisso é simples e exigente: prevenir, diagnosticar e tratar com precisão; orientar com calma; acompanhar de perto.</p>
+            <p>Para que você não saia apenas com uma receita, mas com a certeza do caminho a seguir.</p>
           </div>
         </div>
       </motion.div>
 
-      {/* 3 colunas */}
-      <div className="px-6 md:px-16 mt-12 md:mt-16">
-        <h2 className="font-sora font-bold text-2xl md:text-3xl lg:text-4xl text-black text-center mb-10 md:mb-14">
-          Para quem é a <span className="text-[#CF9D2F]">Active Pilates</span>
+
+    </section>
+
+    <section id="para-quem-cards" className="bg-secondary py-20 md:py-32">
+      <div className="mx-auto px-6 md:px-10 max-w-7xl">
+        <h2 className="font-display font-medium text-3xl md:text-4xl lg:text-5xl text-accent leading-tight mb-14 md:mb-20">
+          Entenda como posso te ajudar
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
           {audiences.map((item, i) => (
             <motion.div
-              key={item.number}
+              key={item.title}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7, delay: i * 0.1 }}
             >
-              <span className="font-sora font-bold text-5xl text-black/8 leading-none block mb-4">
-                {item.number}
-              </span>
-              <h3 className="font-sora font-bold text-lg md:text-xl text-black leading-snug mb-3">
+              <h3 className="font-display font-medium text-xl md:text-2xl text-primary leading-snug">
                 {item.title}
               </h3>
-              <div className="w-8 h-0.5 bg-[#CF9D2F] mb-3" />
-              <p className="text-black/55 text-sm md:text-base leading-relaxed">
+              <p className="text-accent font-body text-sm mb-4">{item.subtitle}</p>
+              <div className="w-8 h-0.5 bg-accent mb-4" />
+              <p className="text-primary/60 font-body text-sm md:text-base leading-relaxed">
                 {item.description}
               </p>
             </motion.div>
           ))}
         </div>
       </div>
-
     </section>
+  </>
   );
 }

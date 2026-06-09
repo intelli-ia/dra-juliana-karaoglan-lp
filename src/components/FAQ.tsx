@@ -7,28 +7,20 @@ import { WA_LINK } from "@/lib/constants";
 
 const faqs = [
   {
-    q: "Nunca fiz Pilates e não tenho flexibilidade. Posso começar mesmo assim?",
-    a: "Sim. O Pilates serve justamente para devolver a mobilidade e a força que o corpo perdeu. Nossas aulas são adaptadas ao seu nível atual, e os instrutores vão te guiar do zero, construindo a sua flexibilidade e força no seu próprio ritmo.",
+    q: "Qual a diferença entre Pediatra e Pneumopediatra?",
+    a: "A Pediatria cuida da saúde integral da criança. A Pneumopediatria é a subespecialidade focada em doenças do aparelho respiratório (asma, rinite, bronquiolite, pneumonias, tosse crônica, chiado).",
   },
   {
-    q: "Tenho dor crônica ou lesão (ex: hérnia de disco). O Pilates Clássico é seguro para mim?",
-    a: "Totalmente. Esse é um dos nossos maiores diferenciais. Com a especialização em dor da nossa fundadora e a formação rigorosa da equipe, o estúdio é o ambiente mais seguro para a sua reabilitação. Os exercícios originais focam exatamente na saúde da coluna e no alívio de tensões.",
+    q: "Quando devo procurar uma pneumopediatra?",
+    a: "Se houver falta de ar, chiado no peito, tosse persistente, pneumonias de repetição, crises noturnas ou piora com exercício/infecções.",
   },
   {
-    q: "Qual a diferença do Pilates Clássico da Active para o Pilates \"comum\"?",
-    a: "No Pilates Clássico, nós seguimos exatamente o sistema criado por Joseph Pilates. Usamos aparelhos com as medidas e tensões de molas originais e aplicamos a dinâmica correta de movimento. O resultado prático disso é que você ganha força, corrige a postura e alivia as dores de forma muito mais rápida e eficiente.",
+    q: "Asma tem cura?",
+    a: "A asma é uma condição controlável. Com diagnóstico correto e tratamento regular, a criança pode ter vida ativa e sem limitações.",
   },
   {
-    q: "Como funcionam as aulas e quantos alunos treinam por horário?",
-    a: "Nossas aulas duram em média 50 a 55 minutos. Para manter o nosso padrão de qualidade, trabalhamos apenas com atendimentos personalizados e turmas bem reduzidas. Assim, garantimos que os instrutores acompanhem cada detalhe da sua execução.",
-  },
-  {
-    q: "Vocês aceitam Wellhub (antigo Gympass)?",
-    a: "Sim! Nós fazemos parte da rede Wellhub e atendemos alunos a partir do plano Gold. Você treina com a nossa estrutura e qualidade utilizando o seu benefício corporativo.",
-  },
-  {
-    q: "Como faço para ver os valores e agendar meu horário?",
-    a: "Basta clicar em qualquer botão de \"Garantir minha vaga\" nesta página. Você vai falar direto com a nossa equipe no WhatsApp, onde passaremos todas as informações sobre planos, horários disponíveis e como agendar sua primeira aula.",
+    q: "Rinite alérgica \"passa sozinha\"?",
+    a: "Pode variar ao longo da vida, mas costuma persistir sem cuidados. Tratar melhora sono, aprendizado e qualidade de vida.",
   },
 ];
 
@@ -36,103 +28,100 @@ export default function FAQSection() {
   const [open, setOpen] = useState<number | null>(null);
 
   return (
-    <section id="faq" className="relative w-full py-16 md:py-36 bg-gray-50">
-      <div className="container mx-auto px-6 md:px-16">
+    <section id="faq" className="relative w-full bg-secondary py-16 md:py-36">
+      <div className="mx-auto px-6 md:px-10 max-w-7xl">
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center max-w-2xl mx-auto mb-10 md:mb-16"
-        >
-          <h2 className="font-sora font-bold text-2xl md:text-3xl lg:text-4xl text-black leading-tight">
-            Ficou com alguma{" "}
-            <span className="text-[#CF9D2F]">dúvida?</span>
-          </h2>
-        </motion.div>
+        <div className="flex flex-col md:flex-row gap-16 md:gap-20">
 
-        <div className="max-w-3xl mx-auto space-y-3 mb-10 md:mb-16">
-          {faqs.map((faq, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: i * 0.07 }}
-              viewport={{ once: true }}
-              className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden"
-            >
-              <button
-                onClick={() => setOpen(open === i ? null : i)}
-                className="w-full flex items-center justify-between gap-3 px-5 md:px-7 py-5 md:py-6 text-left group hover:bg-gray-50/70 transition-colors duration-200"
+          {/* Lado esquerdo */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="md:w-1/3 shrink-0 flex flex-col gap-6"
+          >
+            <h2 className="font-display font-medium text-3xl md:text-4xl lg:text-5xl text-accent leading-tight">
+              Perguntas Frequentes
+            </h2>
+            <p className="text-primary/60 font-body text-base leading-relaxed">
+              Aqui estão algumas perguntas frequentes. Caso ainda tenha alguma dúvida, chame nosso suporte no link abaixo.
+            </p>
+            <CTAButton
+              href={WA_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              label="Falar com suporte"
+            />
+          </motion.div>
+
+          {/* Lado direito */}
+          <div className="md:flex-1 space-y-3">
+            {faqs.map((faq, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: i * 0.07 }}
+                viewport={{ once: true }}
+                className="border-b border-primary/10 overflow-hidden"
               >
-                <span className="font-sora font-semibold text-[15px] md:text-[17px] text-black group-hover:text-[#CF9D2F] transition-colors duration-200 leading-snug">
-                  {faq.q}
-                </span>
-                <span
-                  className={`flex-shrink-0 w-7 h-7 md:w-8 md:h-8 rounded-full flex items-center justify-center transition-all duration-300 ${
-                    open === i
-                      ? "bg-[#CF9D2F] rotate-45"
-                      : "bg-gray-100 group-hover:bg-[#CF9D2F]/10"
-                  }`}
+                <button
+                  onClick={() => setOpen(open === i ? null : i)}
+                  className="w-full flex items-center justify-between gap-3 py-5 text-left group"
                 >
-                  <svg
-                    className={`w-3.5 h-3.5 transition-colors duration-300 ${
-                      open === i ? "text-black" : "text-black/50"
+                  <span className="font-display font-medium text-base md:text-lg text-primary group-hover:text-accent transition-colors duration-200 leading-snug">
+                    {faq.q}
+                  </span>
+                  <span
+                    className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 ${
+                      open === i ? "bg-accent rotate-45" : "bg-primary/10"
                     }`}
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
                   >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 4v16m8-8H4"
-                    />
-                  </svg>
-                </span>
-              </button>
+                    <svg
+                      className={`w-3.5 h-3.5 transition-colors duration-300 ${
+                        open === i ? "text-primary" : "text-primary/50"
+                      }`}
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
+                    </svg>
+                  </span>
+                </button>
 
-              <AnimatePresence initial={false}>
-                {open === i && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3, ease: "easeInOut" }}
-                    className="overflow-hidden"
-                  >
-                    <div className="px-5 md:px-7 pb-5 md:pb-7">
-                      <div className="w-full h-px bg-gray-100 mb-4" />
-                      <p className="text-black/60 leading-relaxed text-[14px] md:text-[16px]">
+                <AnimatePresence initial={false}>
+                  {open === i && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.3, ease: "easeInOut" }}
+                      className="overflow-hidden"
+                    >
+                      <p className="text-primary/55 font-body leading-relaxed text-sm md:text-base pb-5">
                         {faq.a}
                       </p>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </motion.div>
-          ))}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </motion.div>
+            ))}
+          </div>
+
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
+        {/* Rodapé */}
+        <motion.p
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="text-center"
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="text-center text-primary/30 font-body text-xs mt-20 md:mt-32"
         >
-          <p className="text-black/50 text-base md:text-lg mb-5">
-            Ainda tem dúvidas? Fale com a nossa equipe agora pelo WhatsApp.
-          </p>
-          <CTAButton
-            href={WA_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
-            label="Garantir minha vaga"
-          />
-        </motion.div>
+          Dra. Juliana Karaoglan — Todos os direitos reservados.
+        </motion.p>
 
       </div>
     </section>

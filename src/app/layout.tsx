@@ -1,19 +1,25 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Sora } from "next/font/google";
+import { Playfair_Display, Cairo } from "next/font/google";
 
-const sora = Sora({
+const playfair = Playfair_Display({
   subsets: ["latin"],
   display: "swap",
-  weight: ["300", "400", "500", "600", "700", "800"],
+  weight: ["500", "600", "700"],
+  variable: "--font-playfair",
+});
+
+const cairo = Cairo({
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600"],
+  variable: "--font-cairo",
 });
 
 export const metadata: Metadata = {
-  title: "Active Pilates | Pilates Clássico em Salvador",
-  description:
-    "Treine no estúdio com 20 anos de excelência em Pilates Clássico na Bahia. Corpo forte, livre de dores e totalmente saudável.",
+  title: "Dra. Juliana Karaoglan",
+  description: "Dra. Juliana Karaoglan",
   icons: {
     icon: "/logo.svg",
     apple: "/logo.svg",
@@ -27,8 +33,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR">
-      <body className={sora.className}>
-        <Header />
+      <body className={`${playfair.variable} ${cairo.variable} font-body`}>
         <main>{children}</main>
         <Footer />
       </body>
