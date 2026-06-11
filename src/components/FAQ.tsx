@@ -112,16 +112,6 @@ export default function FAQSection() {
 
         </div>
 
-        {/* Rodapé */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="text-center text-primary/30 font-body text-xs mt-20 md:mt-32"
-        >
-          Dra. Juliana Karaoglan — Todos os direitos reservados.
-        </motion.p>
 
       </div>
     </section>

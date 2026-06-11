@@ -1,57 +1,37 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { WA_LINK } from "@/lib/constants";
 
 export function FinalCTASection() {
   return (
-    <section className="relative w-full overflow-hidden py-20 md:py-32">
-
-      {/* Background image + overlay */}
-      <div className="absolute inset-0 z-0">
-        <Image
-          src="/IMG-20250211-WA0206.webp"
-          alt="Background"
-          fill
-          quality={85}
-          sizes="100vw"
-          className="object-cover"
-          style={{ objectPosition: "center 40%" }}
-        />
-        <div className="absolute inset-0 bg-black/70" />
-      </div>
-
-      {/* Detalhe decorativo dourado */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent to-[#CF9D2F]/40 z-10" />
-      <div className="absolute top-20 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#CF9D2F]/60 z-10" />
-
+    <section className="relative w-full bg-primary py-24 md:py-36 overflow-hidden">
       <div className="relative z-10 container mx-auto px-6 md:px-16">
-        <div className="relative max-w-2xl mx-auto text-center">
-          {/* Frosted glass backdrop */}
-          <div
-            className="absolute inset-0 -mx-24 -my-10 rounded-3xl"
-            style={{ backdropFilter: "blur(4px)", WebkitBackdropFilter: "blur(4px)", background: "rgba(0,0,0,0.25)" }}
-          />
+        <div className="text-center">
 
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="relative z-10 mb-8"
+            className="mb-8 space-y-6"
           >
-            <span className="text-[#CF9D2F]/60 font-semibold text-sm uppercase tracking-widest mb-6 block">
-              Active Pilates
-            </span>
-            <h2 className="font-sora font-bold text-2xl md:text-3xl lg:text-4xl text-white leading-tight mb-6">
-              Treine com a linhagem mais autêntica do Pilates Clássico{" "}
-              <span className="text-[#CF9D2F]">em Salvador.</span>
+            <div className="flex justify-center">
+              <Image
+                src="/logo-dra-juliana.svg"
+                alt="Dra. Juliana Karaoglan"
+                width={200}
+                height={80}
+                className="h-auto w-56 md:w-72"
+              />
+            </div>
+            <h2 className="font-display font-medium text-3xl md:text-4xl lg:text-5xl text-accent leading-tight max-w-2xl mx-auto">
+              Você não precisa enfrentar isso sozinho.
             </h2>
-            <p className="text-white/50 text-base md:text-lg leading-relaxed">
-              Mais de 20 anos de excelência, 3.000+ profissionais formados e
-              uma equipe especializada em dor para garantir a sua segurança e evolução.
+            <p className="!font-body text-secondary/70 text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
+              Tosse persistente, chiado no peito ou falta de ar merecem atenção. Quanto antes a criança recebe o cuidado adequado, mais tranquilidade e segurança a família encontra no caminho. Se você chegou até aqui, talvez este seja o momento de cuidar de quem mais importa.
             </p>
           </motion.div>
 
@@ -60,26 +40,26 @@ export function FinalCTASection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
             viewport={{ once: true }}
-            className="relative z-10 flex justify-center mb-6"
+            className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <CTAButton
               href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              label="Garantir minha vaga"
+              label="Agendar minha consulta"
+              size="lg"
+              className="w-full sm:w-auto"
+            />
+            <CTAButton
+              href={WA_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              label="Tirar dúvidas pelo WhatsApp"
+              variant="outline"
+              size="lg"
+              className="w-full sm:w-auto"
             />
           </motion.div>
-
-          <motion.p
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-            viewport={{ once: true }}
-            className="relative z-10 text-white/30 text-sm flex items-center justify-center gap-2"
-          >
-            <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-            Atendimento 24h pelo WhatsApp
-          </motion.p>
 
         </div>
       </div>

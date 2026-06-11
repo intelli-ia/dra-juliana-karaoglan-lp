@@ -102,14 +102,14 @@ export default function JourneySection() {
                   <motion.div
                     initial={{ opacity: 0, x: isLeft ? -32 : 32 }}
                     whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.7, ease: "easeOut", delay: i * 0.1 }}
+                    viewport={{ once: false, amount: 0.4 }}
+                    transition={{ duration: 0.6, ease: "easeOut" }}
                     className={`w-full md:w-[calc(50%-2.5rem)] ${isLeft ? "md:text-right md:pr-10" : "md:text-left md:pl-10"}`}
                   >
                     <p className="text-accent font-body text-xs uppercase tracking-widest mb-2">
                       {step.label}
                     </p>
-                    <h3 className="font-display font-medium text-lg md:text-xl text-secondary leading-snug mb-2">
+                    <h3 className="font-display font-medium text-2xl md:text-3xl text-secondary leading-snug mb-2">
                       {step.title}
                     </h3>
                     <p className="text-secondary/60 font-body text-sm md:text-base leading-relaxed">
@@ -118,11 +118,17 @@ export default function JourneySection() {
                   </motion.div>
 
                   {/* Círculo na linha central */}
-                  <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-accent items-center justify-center shrink-0 z-10 shadow-[0_0_20px_rgba(222,142,120,0.3)]">
+                  <motion.div
+                    initial={{ opacity: 0, scale: 0.5 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: false, amount: 0.4 }}
+                    transition={{ duration: 0.4, ease: "easeOut" }}
+                    className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-accent items-center justify-center shrink-0 z-10 shadow-[0_0_20px_rgba(222,142,120,0.3)]"
+                  >
                     <span className="font-display font-bold text-primary text-xs">
                       {step.number}
                     </span>
-                  </div>
+                  </motion.div>
 
                   <div className="hidden md:block w-[calc(50%-2.5rem)]" />
                 </div>
@@ -145,6 +151,7 @@ export default function JourneySection() {
             target="_blank"
             rel="noopener noreferrer"
             label="Agende sua consulta"
+            size="lg"
           />
         </motion.div>
 

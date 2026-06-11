@@ -86,7 +86,7 @@ export default function TestimonialsSection() {
   const doubledReversed = [...testimonials].reverse().concat([...testimonials].reverse());
 
   return (
-    <section id="depoimentos" className="relative w-full py-20 md:py-36 bg-secondary overflow-hidden">
+    <section id="depoimentos" className="relative w-full py-12 md:py-24 bg-secondary overflow-hidden">
       <div className="container mx-auto px-6 md:px-16 mb-14 md:mb-20">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -94,11 +94,8 @@ export default function TestimonialsSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <span className="text-accent font-semibold text-sm uppercase tracking-widest mb-4 block text-center">
-            Depoimentos
-          </span>
           <h2 className="font-display font-medium text-3xl md:text-5xl lg:text-6xl text-primary leading-tight max-w-2xl mx-auto text-center">
-            O que dizem?
+            Quem já passou<br />por aqui conta.
           </h2>
         </motion.div>
       </div>
@@ -136,6 +133,7 @@ export default function TestimonialsSection() {
           target="_blank"
           rel="noopener noreferrer"
           label="Agende sua consulta"
+          size="lg"
         />
       </div>
 

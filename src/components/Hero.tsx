@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { CTAButton } from "@/components/ui/CTAButton";
+import { VectorLogo } from "@/components/ui/VectorLogo";
 import { WA_LINK } from "@/lib/constants";
 
 export default function HeroSection() {
@@ -63,25 +64,44 @@ export default function HeroSection() {
 
         {/* Conteúdo */}
         <div className="container mx-auto px-6 md:px-32 relative z-10 pt-[49vh] lg:pt-0 lg:-mt-20">
-          <div className="max-w-3xl space-y-7 lg:space-y-9">
+          <div className="max-w-3xl space-y-3 lg:space-y-6">
+
+            {/* Logo */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
+            >
+              <VectorLogo className="text-secondary w-28 md:w-56 h-auto" />
+            </motion.div>
 
             {/* H1 */}
             <motion.h1
               initial={{ opacity: 0, y: 32 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
-              className="font-display font-medium text-[1.7rem] md:text-[3rem] lg:text-[3.8rem] leading-[1.18]"
+              className="font-display font-medium text-[1.25rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[1.18]"
             >
               <span className="block">Cuidar da respiração</span>
               <span className="block">é cuidar da infância.</span>
             </motion.h1>
+
+            {/* H2 */}
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+              className="!font-body font-bold text-sm md:text-xl text-secondary/80 leading-snug max-w-sm lg:max-w-md"
+            >
+              Da prevenção ao tratamento, atenção completa à saúde respiratória infantil.
+            </motion.h2>
 
             {/* Subtítulo */}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.3 }}
-              className="text-secondary/70 font-body text-base md:text-xl leading-relaxed max-w-sm lg:max-w-md"
+              className="text-secondary/70 font-body text-sm md:text-lg leading-relaxed max-w-sm lg:max-w-md"
             >
               Atendimento particular em Pediatria e Pneumopediatria com a Dra. Juliana Karaoglan,
               experiência, acolhimento e orientação clara para famílias em Salvador.
@@ -99,14 +119,37 @@ export default function HeroSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 label="Agende sua consulta"
-                size="lg"
+                size="default"
               />
               <CTAButton
                 href="#sobre"
                 variant="outline"
                 label="Saiba mais"
-                size="lg"
+                size="default"
               />
+            </motion.div>
+
+            {/* Stats */}
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
+              className="flex items-center gap-3 md:gap-6"
+            >
+              {[
+                { value: "+17 anos", label: "de experiência" },
+                { value: "Salvador e\nLauro de Freitas", label: "atendimento" },
+                { value: "Centenas", label: "de famílias atendidas" },
+              ].map((stat, i) => (
+                <div key={i} className={`flex flex-col ${i < 2 ? "pr-6 border-r border-secondary/20" : ""}`}>
+                  <span className="font-display font-medium text-xs md:text-lg leading-tight whitespace-pre-line text-accent">
+                    {stat.value}
+                  </span>
+                  <span className="font-body text-xs md:text-sm text-secondary/60 leading-tight">
+                    {stat.label}
+                  </span>
+                </div>
+              ))}
             </motion.div>
 
           </div>

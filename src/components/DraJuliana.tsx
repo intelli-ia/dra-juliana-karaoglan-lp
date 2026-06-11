@@ -5,9 +5,9 @@ import { motion } from "framer-motion";
 
 export default function DraJulianaSection() {
   return (
-    <section id="sobre" className="bg-secondary py-24 md:py-36">
-      <div className="mx-auto px-6 md:px-10 max-w-7xl">
-        <div className="flex flex-col md:flex-row items-start gap-12 md:gap-20">
+    <section id="sobre" className="bg-secondary min-h-screen flex items-center justify-center py-24 md:py-36">
+      <div className="mx-auto px-6 md:px-10 max-w-7xl w-full">
+        <div className="w-full flex flex-col md:flex-row items-center gap-12 md:gap-20">
 
           {/* Imagem */}
           <motion.div
@@ -15,7 +15,7 @@ export default function DraJulianaSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="w-full md:w-1/4 shrink-0 aspect-[3/4] rounded-2xl overflow-hidden relative"
+            className="w-full md:w-2/5 shrink-0 aspect-[3/4] rounded-2xl overflow-hidden relative"
           >
             <Image
               src="/dra-juliana.png"

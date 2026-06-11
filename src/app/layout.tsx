@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Footer from "@/components/Footer";
+import StickyBar from "@/components/StickyBar";
 import { Playfair_Display, Cairo } from "next/font/google";
 
 const playfair = Playfair_Display({
@@ -36,6 +37,7 @@ export default function RootLayout({
       <body className={`${playfair.variable} ${cairo.variable} font-body`}>
         <main>{children}</main>
         <Footer />
+        <StickyBar />
       </body>
     </html>
   );

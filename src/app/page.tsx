@@ -5,6 +5,7 @@ import JourneySection from "@/components/Journey";
 import DraJulianaSection from "@/components/DraJuliana";
 import LocationsSection from "@/components/Locations";
 import FAQSection from "@/components/FAQ";
+import { FinalCTASection } from "@/components/FinalCTA";
 
 export default function HomePage() {
   return (
@@ -16,6 +17,7 @@ export default function HomePage() {
       <DraJulianaSection />
       <LocationsSection />
       <FAQSection />
+      <FinalCTASection />
     </>
   );
 }
