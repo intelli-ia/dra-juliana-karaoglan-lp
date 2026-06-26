@@ -19,8 +19,8 @@ const cairo = Cairo({
 });
 
 export const metadata: Metadata = {
-  title: "Dra. Juliana Karaoglan",
-  description: "Dra. Juliana Karaoglan",
+  title: "Atendimento Pediatria em Salvador | Dra. Juliana Karaoglan",
+  description: "Pediatra experiente em Salvador. Atendimento de Pediatria e Pneumopediatria com urgência, convênio e particular, consulta dedicada com retorno incluso. Dra. Juliana Karaoglan.",
   icons: {
     icon: "/favicon.svg",
     apple: "/favicon.svg",

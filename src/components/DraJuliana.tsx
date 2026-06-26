@@ -48,12 +48,15 @@ export default function DraJulianaSection() {
                 e especialização em Pneumologia Pediátrica na Santa Casa de Misericórdia de São Paulo.
               </p>
               <p>
-                Atuo há mais de 17 anos em hospital de grande porte e consultório, com foco em
-                prevenção, diagnóstico e tratamento das doenças respiratórias da infância.
+                Atuo há mais de 17 anos em hospital de grande porte e consultório em Salvador —
+                pediatra experiente com foco em prevenção, diagnóstico e tratamento das doenças
+                respiratórias da infância. Atendo por convênio e particular, com consulta dedicada
+                e retorno incluso para acompanhamento real da sua criança.
               </p>
               <p>
                 Mãe da Lara e do Edu, trago para a prática clínica uma escuta atenta,
-                linguagem simples e atenção sem pressa.
+                linguagem simples e atenção sem pressa — inclusive com atendimento com urgência
+                quando o momento pede.
               </p>
             </div>
           </motion.div>

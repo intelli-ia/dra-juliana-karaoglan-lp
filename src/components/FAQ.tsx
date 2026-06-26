@@ -7,6 +7,18 @@ import { WA_LINK } from "@/lib/constants";
 
 const faqs = [
   {
+    q: "A Dra. Juliana atende por convênio ou só particular?",
+    a: "Atende por convênio e particular. Entre em contato pelo WhatsApp para confirmar se o seu plano é aceito e agendar sua consulta.",
+  },
+  {
+    q: "Tem atendimento com urgência?",
+    a: "Sim. Quando a criança precisa de atenção rápida — falta de ar, chiado intenso ou febre alta — o atendimento com urgência é possível. Consulte disponibilidade pelo WhatsApp.",
+  },
+  {
+    q: "A consulta inclui retorno?",
+    a: "Sim. O retorno faz parte do acompanhamento. Após a consulta, é possível agendar o retorno para avaliar a evolução do tratamento e ajustar a conduta se necessário.",
+  },
+  {
     q: "Qual a diferença entre Pediatra e Pneumopediatra?",
     a: "A Pediatria cuida da saúde integral da criança. A Pneumopediatria é a subespecialidade focada em doenças do aparelho respiratório (asma, rinite, bronquiolite, pneumonias, tosse crônica, chiado).",
   },
@@ -17,10 +29,6 @@ const faqs = [
   {
     q: "Asma tem cura?",
     a: "A asma é uma condição controlável. Com diagnóstico correto e tratamento regular, a criança pode ter vida ativa e sem limitações.",
-  },
-  {
-    q: "Rinite alérgica \"passa sozinha\"?",
-    a: "Pode variar ao longo da vida, mas costuma persistir sem cuidados. Tratar melhora sono, aprendizado e qualidade de vida.",
   },
 ];
 
@@ -45,13 +53,13 @@ export default function FAQSection() {
               Perguntas Frequentes
             </h2>
             <p className="text-primary/60 font-body text-base leading-relaxed">
-              Aqui estão algumas perguntas frequentes. Caso ainda tenha alguma dúvida, chame nosso suporte no link abaixo.
+              Dúvidas sobre atendimento de Pediatria em Salvador, convênios, urgência ou retorno? Respondemos as mais comuns abaixo — e estamos no WhatsApp para o que mais precisar.
             </p>
             <CTAButton
               href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              label="Falar com suporte"
+              label="Falar pelo WhatsApp"
             />
           </motion.div>
 

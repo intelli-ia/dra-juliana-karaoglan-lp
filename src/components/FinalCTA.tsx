@@ -28,10 +28,10 @@ export function FinalCTASection() {
               />
             </div>
             <h2 className="font-display font-medium text-3xl md:text-4xl lg:text-5xl text-accent leading-tight max-w-2xl mx-auto">
-              Você não precisa enfrentar isso sozinho.
+              Sua criança precisa de atenção agora?
             </h2>
             <p className="!font-body text-secondary/70 text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
-              Tosse persistente, chiado no peito ou falta de ar merecem atenção. Quanto antes a criança recebe o cuidado adequado, mais tranquilidade e segurança a família encontra no caminho. Se você chegou até aqui, talvez este seja o momento de cuidar de quem mais importa.
+              Tosse persistente, chiado no peito ou falta de ar merecem atendimento de Pediatria com quem é experiente e cuida de verdade. Agende uma consulta dedicada — convênio e particular, com urgência quando necessário e retorno para acompanhar a evolução da sua criança.
             </p>
           </motion.div>
 

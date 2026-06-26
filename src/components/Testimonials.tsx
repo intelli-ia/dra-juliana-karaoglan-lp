@@ -86,7 +86,7 @@ export default function TestimonialsSection() {
   const doubledReversed = [...testimonials].reverse().concat([...testimonials].reverse());
 
   return (
-    <section id="depoimentos" className="relative w-full py-12 md:py-24 bg-secondary overflow-hidden">
+    <section id="depoimentos" className="relative w-full py-12 md:py-24 bg-secondary overflow-hidden -mt-px">
       <div className="container mx-auto px-6 md:px-16 mb-14 md:mb-20">
         <motion.div
           initial={{ opacity: 0, y: 24 }}

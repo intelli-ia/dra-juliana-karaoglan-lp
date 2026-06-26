@@ -72,7 +72,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
             >
-              <VectorLogo className="text-secondary w-28 md:w-56 h-auto" />
+              <VectorLogo className="text-secondary w-44 md:w-56 h-auto" />
             </motion.div>
 
             {/* H1 */}
@@ -80,10 +80,10 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 32 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
-              className="font-display font-medium text-[1.25rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[1.18]"
+              className="font-display font-medium text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[1.18]"
             >
-              <span className="block">Cuidar da respiração</span>
-              <span className="block">é cuidar da infância.</span>
+              <span className="block">Pediatra em Salvador</span>
+              <span className="block">com consulta dedicada.</span>
             </motion.h1>
 
             {/* H2 */}
@@ -93,7 +93,7 @@ export default function HeroSection() {
               transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
               className="!font-body font-bold text-sm md:text-xl text-secondary/80 leading-snug max-w-sm lg:max-w-md"
             >
-              Da prevenção ao tratamento, atenção completa à saúde respiratória infantil.
+              Atendimento de Pediatria com urgência, retorno e escuta real — do primeiro sintoma ao acompanhamento.
             </motion.h2>
 
             {/* Subtítulo */}
@@ -103,8 +103,8 @@ export default function HeroSection() {
               transition={{ duration: 0.7, delay: 0.3 }}
               className="text-secondary/70 font-body text-sm md:text-lg leading-relaxed max-w-sm lg:max-w-md"
             >
-              Atendimento particular em Pediatria e Pneumopediatria com a Dra. Juliana Karaoglan,
-              experiência, acolhimento e orientação clara para famílias em Salvador.
+              Convênio e particular. Consulta com retorno incluso. Dra. Juliana Karaoglan —
+              pediatra experiente há mais de 17 anos, atendendo famílias em Salvador e Lauro de Freitas.
             </motion.p>
 
             {/* CTAs */}
@@ -138,8 +138,8 @@ export default function HeroSection() {
             >
               {[
                 { value: "+17 anos", label: "de experiência" },
-                { value: "Salvador e\nLauro de Freitas", label: "atendimento" },
-                { value: "Centenas", label: "de famílias atendidas" },
+                { value: "Convênio e\nParticular", label: "formas de atendimento" },
+                { value: "Consulta com\nRetorno", label: "incluso na consulta" },
               ].map((stat, i) => (
                 <div key={i} className={`flex flex-col ${i < 2 ? "pr-6 border-r border-secondary/20" : ""}`}>
                   <span className="font-display font-medium text-xs md:text-lg leading-tight whitespace-pre-line text-accent">

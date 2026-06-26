@@ -28,13 +28,13 @@ const steps = [
     number: "04",
     label: "Quarto passo",
     title: "Plano de cuidado",
-    description: "Tratamento individualizado, com orientações claras para casa e sinais de alerta.",
+    description: "Tratamento individualizado, com orientações claras para casa, sinais de alerta — e retorno agendado para garantir a evolução.",
   },
   {
     number: "05",
     label: "Último passo",
-    title: "Acompanhamento",
-    description: "Ajustes de conduta, prevenção de novas crises e canal aberto para dúvidas.",
+    title: "Retorno e acompanhamento",
+    description: "Consulta de retorno inclusa para ajuste de conduta, prevenção de novas crises e canal aberto para dúvidas.",
   },
 ];
 

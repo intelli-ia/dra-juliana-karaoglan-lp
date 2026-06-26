@@ -36,7 +36,7 @@ export default function ForWhomSection() {
         <div className="flex flex-col md:flex-row items-center gap-10 md:gap-20">
           <div className="md:w-1/2 shrink-0 space-y-6">
             <h2 className="font-display font-medium text-3xl md:text-4xl lg:text-5xl text-accent leading-tight">
-              A infância pede tempo, cuidado e verdade.
+              Atendimento de Pediatria com tempo, cuidado e verdade.
             </h2>
             <div className="w-4/5 aspect-[4/3] rounded-3xl overflow-hidden relative">
               <Image
@@ -52,9 +52,9 @@ export default function ForWhomSection() {
           <div className="md:flex-1 space-y-5 text-secondary font-body text-base md:text-lg leading-relaxed">
             <p>Nem toda tosse é "normal", nem toda falta de ar é "fase". Por trás de cada sintoma existe uma criança que precisa respirar bem para crescer bem — e uma família que merece clareza e tranquilidade.</p>
             <p>Escolhi a Pneumopediatria porque a respiração é a base da vida. Quando ela está protegida, o sono melhora, a energia volta, o aprendizado flui e a casa respira alívio.</p>
-            <p>É assim que trabalho: escuta primeiro, conduta responsável depois. Sem atalhos. Sem pressa. Com ciência atualizada e linguagem acessível.</p>
-            <p>Meu compromisso é simples e exigente: prevenir, diagnosticar e tratar com precisão; orientar com calma; acompanhar de perto.</p>
-            <p>Para que você não saia apenas com uma receita, mas com a certeza do caminho a seguir.</p>
+            <p>É assim que trabalho: escuta primeiro, conduta responsável depois. Sem atalhos. Com ciência atualizada, linguagem acessível — e capacidade de agir com urgência quando a situação pede.</p>
+            <p>Meu compromisso vai além da consulta: prevenir, diagnosticar e tratar com precisão; orientar com calma; e acompanhar de perto com retorno para garantir a evolução do tratamento.</p>
+            <p>Para que você não saia apenas com uma receita, mas com a certeza do caminho a seguir — em consulta dedicada, sem pressa, com atenção real à sua criança.</p>
           </div>
         </div>
       </motion.div>
