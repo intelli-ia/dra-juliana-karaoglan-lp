@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { CTAButton } from "@/components/ui/CTAButton";
+import { WA_LINK } from "@/lib/constants";
 
 export default function DesireSection() {
   return (
@@ -63,7 +64,7 @@ export default function DesireSection() {
             viewport={{ once: true }}
           >
             <CTAButton
-              href="https://wa.me/5571991011008"
+              href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
               label="Quero viver essa experiência"

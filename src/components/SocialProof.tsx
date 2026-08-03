@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { TestimonialsColumn } from "@/components/ui/testimonials-columns";
+import { WA_LINK } from "@/lib/constants";
 
 const testimonials = [
   {
@@ -103,7 +104,7 @@ export default function TestimonialsSection() {
             E você será o nosso próximo piloto!
           </p>
           <CTAButton
-            href="https://wa.me/5571991011008"
+            href={WA_LINK}
             target="_blank"
             rel="noopener noreferrer"
             label="Quero ser o próximo"
