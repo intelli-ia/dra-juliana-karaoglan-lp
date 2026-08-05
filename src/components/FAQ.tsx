@@ -7,16 +7,16 @@ import { WA_LINK } from "@/lib/constants";
 
 const faqs = [
   {
-    q: "A Dra. Juliana atende por convênio ou só particular?",
-    a: "Atende por convênio e particular. Entre em contato pelo WhatsApp para confirmar se o seu plano é aceito e agendar sua consulta.",
+    q: "Como funciona o atendimento da Dra. Juliana?",
+    a: "O atendimento é particular, com consulta dedicada e sem pressa. Entre em contato pelo WhatsApp para agendar o melhor horário.",
   },
   {
     q: "Tem atendimento com urgência?",
     a: "Sim. Quando a criança precisa de atenção rápida — falta de ar, chiado intenso ou febre alta — o atendimento com urgência é possível. Consulte disponibilidade pelo WhatsApp.",
   },
   {
-    q: "A consulta inclui retorno?",
-    a: "Sim. O retorno faz parte do acompanhamento. Após a consulta, é possível agendar o retorno para avaliar a evolução do tratamento e ajustar a conduta se necessário.",
+    q: "A Dra. Juliana acompanha o caso após a consulta?",
+    a: "Sim. Após a consulta, a Dra. Juliana mantém canal aberto para dúvidas e orientações, garantindo atenção contínua à evolução da criança.",
   },
   {
     q: "Qual a diferença entre Pediatra e Pneumopediatra?",
@@ -53,7 +53,7 @@ export default function FAQSection() {
               Perguntas Frequentes
             </h2>
             <p className="text-primary/60 font-body text-base leading-relaxed">
-              Dúvidas sobre atendimento de Pediatria em Salvador, convênios, urgência ou retorno? Respondemos as mais comuns abaixo — e estamos no WhatsApp para o que mais precisar.
+              Dúvidas sobre atendimento de Pediatria em Salvador ou urgência? Respondemos as mais comuns abaixo — e estamos no WhatsApp para o que mais precisar.
             </p>
             <CTAButton
               href={WA_LINK}

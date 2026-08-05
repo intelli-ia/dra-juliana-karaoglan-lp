@@ -53,7 +53,7 @@ export default function ForWhomSection() {
             <p>Nem toda tosse é "normal", nem toda falta de ar é "fase". Por trás de cada sintoma existe uma criança que precisa respirar bem para crescer bem — e uma família que merece clareza e tranquilidade.</p>
             <p>Escolhi a Pneumopediatria porque a respiração é a base da vida. Quando ela está protegida, o sono melhora, a energia volta, o aprendizado flui e a casa respira alívio.</p>
             <p>É assim que trabalho: escuta primeiro, conduta responsável depois. Sem atalhos. Com ciência atualizada, linguagem acessível — e capacidade de agir com urgência quando a situação pede.</p>
-            <p>Meu compromisso vai além da consulta: prevenir, diagnosticar e tratar com precisão; orientar com calma; e acompanhar de perto com retorno para garantir a evolução do tratamento.</p>
+            <p>Meu compromisso vai além da consulta: prevenir, diagnosticar e tratar com precisão; orientar com calma; e acompanhar de perto para garantir a evolução do tratamento.</p>
             <p>Para que você não saia apenas com uma receita, mas com a certeza do caminho a seguir — em consulta dedicada, sem pressa, com atenção real à sua criança.</p>
           </div>
         </div>

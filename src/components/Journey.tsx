@@ -28,13 +28,13 @@ const steps = [
     number: "04",
     label: "Quarto passo",
     title: "Plano de cuidado",
-    description: "Tratamento individualizado, com orientações claras para casa, sinais de alerta — e retorno agendado para garantir a evolução.",
+    description: "Tratamento individualizado, com orientações claras para casa e sinais de alerta para garantir a evolução.",
   },
   {
     number: "05",
     label: "Último passo",
-    title: "Retorno e acompanhamento",
-    description: "Consulta de retorno inclusa para ajuste de conduta, prevenção de novas crises e canal aberto para dúvidas.",
+    title: "Acompanhamento contínuo",
+    description: "Canal aberto para dúvidas, orientação pós-consulta e atenção contínua à evolução da sua criança.",
   },
 ];
 

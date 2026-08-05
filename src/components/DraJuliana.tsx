@@ -50,8 +50,8 @@ export default function DraJulianaSection() {
               <p>
                 Atuo há mais de 17 anos em hospital de grande porte e consultório em Salvador —
                 pediatra experiente com foco em prevenção, diagnóstico e tratamento das doenças
-                respiratórias da infância. Atendo por convênio e particular, com consulta dedicada
-                e retorno incluso para acompanhamento real da sua criança.
+                respiratórias da infância. Atendo em consultório particular, com consulta dedicada
+                e acompanhamento real da sua criança.
               </p>
               <p>
                 Mãe da Lara e do Edu, trago para a prática clínica uma escuta atenta,

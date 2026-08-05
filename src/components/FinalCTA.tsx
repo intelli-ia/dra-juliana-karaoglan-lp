@@ -31,7 +31,7 @@ export function FinalCTASection() {
               Sua criança precisa de atenção agora?
             </h2>
             <p className="!font-body text-secondary/70 text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
-              Tosse persistente, chiado no peito ou falta de ar merecem atendimento de Pediatria com quem é experiente e cuida de verdade. Agende uma consulta dedicada — convênio e particular, com urgência quando necessário e retorno para acompanhar a evolução da sua criança.
+              Tosse persistente, chiado no peito ou falta de ar merecem atendimento de Pediatria com quem é experiente e cuida de verdade. Agende uma consulta dedicada — atendimento particular, com urgência quando necessário e acompanhamento de perto da evolução da sua criança.
             </p>
           </motion.div>
 
